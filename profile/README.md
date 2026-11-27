@@ -1,0 +1,9 @@
+# ILLAA Engineering
+
+We design and build AI systems for workflows where actions have real consequences. Based in SoCal, we deliver remotely from architecture through implementation and acceptance testing.
+
+- **[Bounded Agentic Execution](https://github.com/illaa-engineering/bounded-agentic-execution-architecture)** — A runnable reference for checking authority, enforcing approvals and verifying outcomes. Four synthetic tests pass.
+- **[V.I.R.A.L. Motorsport](https://github.com/RizAISystems/VIRAL)** — A synthetic demonstration of vehicle telemetry and driver feedback, with a path to customer-funded integration.
+- **Road Hazard Intelligence** — A proposed road-hazard intelligence system. The first funded milestone would test how observations from multiple vehicles become a warning in synthetic replay.
+
+[illaa.ai](https://illaa.ai/)
