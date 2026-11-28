@@ -1,6 +1,6 @@
 # ILLAA Engineering
 
-**Innovative, Intelligent Systems Engineering.**
+**Intelligent Learning, Logical Architecture & Autonomy**
 
 We design and build AI systems for workflows where actions have real consequences. Based in SoCal, we deliver remotely from architecture through implementation and acceptance testing.
 
