@@ -1,5 +1,7 @@
 # ILLAA Engineering
 
+**[Workflow Verification](https://illaa.ai/workflow-verification/#synthetic)** · Rerun the synthetic warehouse handoff tests for approvals, duplicate requests and mismatched receiving records.
+
 **Intelligent Learning, Logical Architecture & Autonomy**
 
 We design and build AI systems for workflows where actions have real consequences. Based in SoCal, we deliver remotely from architecture through implementation and acceptance testing.
